@@ -1679,28 +1679,36 @@ file. Upload that PDF to Gradescope. You can knit to HTML while working
 if you find its clickable table of contents more readable, but you must
 submit the PDF version.</p>
 <p><strong>The assignment is due Friday October 2 by 1:30 PM</strong>.
-The assignment is worth 14 points. Questions will be assigned a score of
+The assignment is worth 16 points. Questions will be assigned a score of
 0 (no credit), 1 (partial credit), or a 2 (full credit).</p>
 </div>
 <div id="questions" class="section level1">
 <h1>Questions</h1>
-<div id="question-1-ai-prompt-for-sum-score" class="section level2">
-<h2>Question 1: AI Prompt for Sum Score</h2>
+<div id="question-1-decisions-about-the-depression-sum-score" class="section level2">
+<h2>Question 1: Decisions About the Depression Sum Score</h2>
 <p>One of the main study variables, depressive symptoms, is measured by
 seven questionnaire items, each measuring a different aspect of the
-construct. When analyzing such data, researchers often form composite
-scores by summing measures of the same construct within each person. In
-this example, the sum score represents a person’s overall level of
-depressive symptoms. Ask AI the following question and paste its
-response into your answer:</p>
+construct. Researchers often combine such items into a sum score
+representing each person’s overall level of depressive symptoms. Ask AI
+the following question:</p>
 <blockquote>
 <p>What decisions should a researcher make when using R to compute a sum
 score from multiple questionnaire items measuring the same
 construct?</p>
 </blockquote>
-<p>Review AI’s recommendations and determine which apply to these data.
-Then write a self-contained prompt asking AI to generate R code that
-adds a sum score called <code>Depression</code> as a new variable in the
+<p>In the next question, you will compute the <code>Depression</code>
+sum score. Most of AI’s recommendations may not be relevant or possible
+to evaluate here—for example, whether the items form a single dimension.
+Identify those that dictate how the sum score should be computed, and
+briefly explain why you selected them.</p>
+<p>Your response should include 1) AI’s answer and 2) your
+explanation.</p>
+</div>
+<div id="question-2-ai-prompt-for-sum-score" class="section level2">
+<h2>Question 2: AI Prompt for Sum Score</h2>
+<p>Using the decisions you identified in Question 1, write a
+self-contained prompt asking AI to generate R code that adds a sum score
+called <code>Depression</code> as a new variable in the
 <code>assign0</code> data frame. Some respondents did not answer all
 seven depression questionnaire items. Because a sum based on fewer than
 seven items would not be comparable to scores based on all seven, you
@@ -1709,13 +1717,13 @@ participants who answered every item. The score should be missing (NA)
 otherwise. Make sure that your prompt provides the name of the data
 frame and the names of the variables you want in your audit. Without
 that, the AI will produce generic code that you need to modify.</p>
-<p>Your response should include: 1) the AI’s answer to your question, 2)
-your prompt, and 3) the resulting R code. Your response will be graded
-according to whether the prompt provides AI with the information
-necessary to create the requested variable correctly.</p>
+<p>Your response should include: 1) your prompt, and 2) the resulting R
+code. Your response will be graded according to whether the prompt
+provides AI with the information necessary to create the requested
+variable correctly.</p>
 </div>
-<div id="question-2-audit-the-sum-score-code" class="section level2">
-<h2>Question 2: Audit the Sum Score Code</h2>
+<div id="question-3-audit-the-sum-score-code" class="section level2">
+<h2>Question 3: Audit the Sum Score Code</h2>
 <p>AI models are usually very good at coding, but they still produce
 error rates that are far too high to trust in a research setting. Thus,
 you should audit the AI-generated code. The first step is to educate
@@ -1737,8 +1745,8 @@ default does. If the code does not perform one of these operations, or
 performs it incorrectly, say so and explain what it does instead. Your
 response should address all four components.</p>
 </div>
-<div id="question-3-ai-prompt-for-verification-checks" class="section level2">
-<h2>Question 3: AI Prompt for Verification Checks</h2>
+<div id="question-4-ai-prompt-for-verification-checks" class="section level2">
+<h2>Question 4: AI Prompt for Verification Checks</h2>
 <p>Next, you will perform verification checks. Continue the same AI
 conversation. Ask AI the following question:</p>
 <blockquote>
@@ -1756,17 +1764,20 @@ your prompt, and 3) the resulting R code. Your response will be graded
 according to whether the prompt provides AI with the information
 necessary to perform the verification steps correctly.</p>
 </div>
-<div id="question-4-explain-the-verification-code" class="section level2">
-<h2>Question 4: Explain the Verification Code</h2>
+<div id="question-5-explain-the-verification-code" class="section level2">
+<h2>Question 5: Explain the Verification Code</h2>
 <p>Again, you should audit the AI-generated code by educating yourself
-about the syntax components it produced. Each of your verification steps
-is essentially a recipe that combines multiple instructions or tasks.
-Describe what the code for each verification step does. Write the
-explanation that would allow a colleague to look at the code and
-understand each component’s purpose.</p>
+about the syntax it produced. Suppose you were tasked with creating a
+documented codebook for the data in your lab. Write a brief
+(one-paragraph) explanation of each verification check that would be
+suitable for such a codebook. A colleague who reads your paragraph but
+not the code should be able to state what the check is looking for, how
+the code accomplishes it, and what result would indicate that the sum
+score was computed incorrectly. Your response should include a paragraph
+for each of your two checks.</p>
 </div>
-<div id="question-5-ai-prompt-for-clinical-cutoff" class="section level2">
-<h2>Question 5: AI Prompt for Clinical Cutoff</h2>
+<div id="question-6-ai-prompt-for-clinical-cutoff" class="section level2">
+<h2>Question 6: AI Prompt for Clinical Cutoff</h2>
 <p>With this particular depression inventory, researchers routinely
 interpret a value of 17 or higher as indicating clinically elevated
 symptoms. Recode the <code>Depression</code> sum score into a new binary
@@ -1785,8 +1796,8 @@ code. Your response will be graded according to whether the prompt
 provides AI with the information necessary to perform the computation
 and verification steps correctly.</p>
 </div>
-<div id="question-6-convert-binary-variables-to-factors" class="section level2">
-<h2>Question 6: Convert Binary Variables to Factors</h2>
+<div id="question-7-convert-binary-variables-to-factors" class="section level2">
+<h2>Question 7: Convert Binary Variables to Factors</h2>
 <p>After adding the new variable, the data frame includes three binary
 categorical variables scored 0 and 1 (<code>Female</code>,
 <code>Treatment</code>, and <code>ClinicalDep</code>). Internally, R
@@ -1798,8 +1809,8 @@ new <code>ClinicalDep</code> variable, use “Subclinical” and “Clinical”
 as the labels. Your task for this question is to assemble the R code
 that converts the binary variables to factors.</p>
 </div>
-<div id="question-7-ai-review-of-factor-code" class="section level2">
-<h2>Question 7: AI Review of Factor Code</h2>
+<div id="question-8-ai-review-of-factor-code" class="section level2">
+<h2>Question 8: AI Review of Factor Code</h2>
 <p>After converting the three binary variables to factor variables,
 write a self-contained prompt asking AI to review your code and
 determine whether it correctly performed the requested conversions. Also
