@@ -37,7 +37,7 @@ Your code:
 # TYPE YOUR CODE HERE
 ```
 
-# 2. Scatterplot Matrix and Correlation Matrix
+# 2. Scatterplot Matrix
 
 Your code:
 
@@ -45,19 +45,11 @@ Your code:
 # TYPE YOUR CODE HERE
 ```
 
-# 3. Predictor With the Highest *R*²
+# 3. Correlation Between Your Variables
 
 TYPE YOUR ANSWER HERE
 
-# 4. Correlation Between Your Variables
-
-TYPE YOUR ANSWER HERE
-
-# 5. Point-Biserial Correlation
-
-TYPE YOUR ANSWER HERE
-
-# 6. Scatterplot, Regression, and Confidence Intervals
+# 4. Scatterplot and Regression
 
 Your code:
 
@@ -65,22 +57,18 @@ Your code:
 # TYPE YOUR CODE HERE
 ```
 
-# 7. Interpretation of the Intercept
+# 5. Interpretation of the Intercept
 
 TYPE YOUR ANSWER HERE
 
-# 8. Significance Test for the Intercept
+# 6. Significance Test for the Intercept
 
 TYPE YOUR ANSWER HERE
 
-# 9. Interpretation of the Slope
+# 7. Interpretation of the Slope
 
 TYPE YOUR ANSWER HERE
 
-# 10. Confidence Interval for the Slope
-
-TYPE YOUR ANSWER HERE
-
-# 11. Reflection on AI
+# 8. Reflection on AI
 
 TYPE YOUR ANSWER HERE

@@ -1769,73 +1769,46 @@ the <a href="https://craigenders.github.io/psych250a/labs/Week%2010%20Lab.%20Cor
 below.</p>
 <div id="load-packages-import-the-data-and-summarize-the-variables" class="section level2">
 <h2>1. Load packages, import the data, and summarize the variables</h2>
-<p>Use <code>library()</code> to load the <code>estimatr</code>,
-<code>GGally</code>, <code>ggplot2</code>, <code>psych</code>, and
-<code>summarytools</code> packages. Import your chosen data set from its
-URL into an R data frame. Use <code>dfSummary()</code> from the
-<code>summarytools</code> package to obtain numeric and visual summaries
-of all variables. Modify the code in the <a href="https://craigenders.github.io/psych250a/labs/Week%2010%20Lab.%20Correlation%20and%20Regression.html#preliminaries-loading-packages">Preliminaries:
+<p>Use <code>library()</code> to load the <code>GGally</code>,
+<code>ggplot2</code>, and <code>summarytools</code> packages. Import
+your chosen data set from its URL into an R data frame. Use
+<code>dfSummary()</code> from the <code>summarytools</code> package to
+obtain numeric and visual summaries of all variables. Modify the code in
+the <a href="https://craigenders.github.io/psych250a/labs/Week%2010%20Lab.%20Correlation%20and%20Regression.html#preliminaries-loading-packages">Preliminaries:
 Loading Packages</a>, <a href="https://craigenders.github.io/psych250a/labs/Week%2010%20Lab.%20Correlation%20and%20Regression.html#importing-data">Importing
 Data</a>, and <a href="https://craigenders.github.io/psych250a/labs/Week%2010%20Lab.%20Correlation%20and%20Regression.html#summarizing-data">Summarizing
 Data</a> sections of the Week 10 lab.</p>
 </div>
-<div id="obtain-the-scatterplot-matrix-and-correlation-matrix" class="section level2">
-<h2>2. Obtain the scatterplot matrix and correlation matrix</h2>
+<div id="obtain-the-scatterplot-matrix" class="section level2">
+<h2>2. Obtain the scatterplot matrix</h2>
 <p>Use the <code>ggpairs()</code> function from the <code>GGally</code>
-package to obtain a scatterplot matrix of your outcome, your explanatory
-variable, your data set’s binary sex variable (<code>Male</code> or
-<code>Female</code>), and one or two other numeric variables of your
-choice. Then use the <code>corr.test()</code> function from the
-<code>psych</code> package to obtain the correlation matrix for the same
-variables. Modify the code in the <a href="https://craigenders.github.io/psych250a/labs/Week%2010%20Lab.%20Correlation%20and%20Regression.html#selecting-variables-to-correlate">Selecting
-Variables to Correlate</a>, <a href="https://craigenders.github.io/psych250a/labs/Week%2010%20Lab.%20Correlation%20and%20Regression.html#scatterplot-matrix">Scatterplot
-Matrix</a>, and <a href="https://craigenders.github.io/psych250a/labs/Week%2010%20Lab.%20Correlation%20and%20Regression.html#correlation-matrix">Correlation
+package to obtain a scatterplot matrix of your explanatory variable and
+your outcome. List the explanatory variable first so that it appears on
+the horizontal axis of the scatterplot and the outcome appears on the
+vertical axis. The upper-right panel of the matrix displays the
+correlation between the two variables. Modify the code in the <a href="https://craigenders.github.io/psych250a/labs/Week%2010%20Lab.%20Correlation%20and%20Regression.html#selecting-variables-to-correlate">Selecting
+Variables to Correlate</a> and <a href="https://craigenders.github.io/psych250a/labs/Week%2010%20Lab.%20Correlation%20and%20Regression.html#scatterplot-matrix">Scatterplot
 Matrix</a> sections of the Week 10 lab.</p>
 </div>
-<div id="identify-the-predictor-with-the-highest-r²" class="section level2">
-<h2>3. Identify the predictor with the highest <em>R</em>²</h2>
-<p>The next analysis uses your outcome variable in a regression. Based
-on your results from Task 2, which of the other variables in your
-correlation matrix would produce the highest <em>R</em>²? Explain your
-reasoning.</p>
-</div>
 <div id="interpret-the-correlation-between-your-variables" class="section level2">
-<h2>4. Interpret the correlation between your variables</h2>
+<h2>3. Interpret the correlation between your variables</h2>
 <p>Consider the correlation between your explanatory variable and your
 outcome from Task 2. State the value of the correlation, then provide an
 interpretation that includes its direction and its strength.</p>
 </div>
-<div id="interpret-the-point-biserial-correlation" class="section level2">
-<h2>5. Interpret the point-biserial correlation</h2>
-<p>Consider the correlation between your data set’s binary sex variable
-(<code>Male</code> or <code>Female</code>) and your outcome from Task 2.
-This correlation is different from the others because the sex variable
-is a binary variable (coded 0 and 1) rather than a continuous one. A
-correlation between a binary variable and a continuous variable is a
-special case known as the point-biserial correlation. It is still
-interpretable, but you need to attend to the coding, that is, to what
-constitutes a “high” and a “low” score on the binary sex variable. State
-the value of the correlation, then provide an interpretation that
-includes its direction and its strength.</p>
-</div>
 <div id="perform-the-regression-analysis" class="section level2">
-<h2>6. Perform the regression analysis</h2>
+<h2>4. Perform the regression analysis</h2>
 <p>Use the <code>ggplot2</code> package to obtain a scatterplot with a
 regression line for an analysis that predicts your outcome from your
-explanatory variable. Keep the shaded band that
-<code>geom_smooth()</code> draws around the line by default. Then use
-the <code>lm()</code> function to perform the regression analysis, and
-use the <code>confint()</code> function to obtain 95% confidence
-intervals for the regression coefficients. Modify the code in the <a href="https://craigenders.github.io/psych250a/labs/Week%2010%20Lab.%20Correlation%20and%20Regression.html#scatterplot-with-regression-line">Scatterplot
-With Regression Line</a>, <a href="https://craigenders.github.io/psych250a/labs/Week%2010%20Lab.%20Correlation%20and%20Regression.html#linear-regression">Linear
-Regression</a>, and <a href="https://craigenders.github.io/psych250a/labs/Week%2010%20Lab.%20Correlation%20and%20Regression.html#confidence-intervals-for-the-regression-coefficients">Confidence
-Intervals for the Regression Coefficients</a> sections of the Week 10
-lab.</p>
+explanatory variable. Then use the <code>lm()</code> function to perform
+the regression analysis. Modify the code in the <a href="https://craigenders.github.io/psych250a/labs/Week%2010%20Lab.%20Correlation%20and%20Regression.html#scatterplot-with-regression-line">Scatterplot
+With Regression Line</a> and <a href="https://craigenders.github.io/psych250a/labs/Week%2010%20Lab.%20Correlation%20and%20Regression.html#linear-regression">Linear
+Regression</a> sections of the Week 10 lab.</p>
 </div>
 <div id="interpret-the-intercept" class="section level2">
-<h2>7. Interpret the intercept</h2>
+<h2>5. Interpret the intercept</h2>
 <p>Provide an interpretation of the intercept coefficient from your
-regression analysis in Task 6. Your answer should explain what the
+regression analysis in Task 4. Your answer should explain what the
 intercept represents in terms of the variables in your analysis and
 include its numerical value. Then evaluate whether the intercept is a
 meaningful value in this data set. In some analyses, the intercept is a
@@ -1844,39 +1817,28 @@ of the observed data. Is that the case here? Explain why or why not,
 using the data table and your results from Task 1.</p>
 </div>
 <div id="evaluate-the-significance-test-for-the-intercept" class="section level2">
-<h2>8. Evaluate the significance test for the intercept</h2>
+<h2>6. Evaluate the significance test for the intercept</h2>
 <p>The regression output includes a <em>t</em> statistic and
 <em>p</em>-value for the intercept, which test the null hypothesis that
 the population intercept equals 0. Using your interpretation of the
-intercept from Task 7, restate this null hypothesis in terms of your
+intercept from Task 5, restate this null hypothesis in terms of your
 variables. Then evaluate whether this significance test addresses a
 meaningful question in this study. Explain your reasoning.</p>
 </div>
 <div id="interpret-the-slope" class="section level2">
-<h2>9. Interpret the slope</h2>
+<h2>7. Interpret the slope</h2>
 <p>Provide an interpretation of the slope coefficient from your
-regression analysis in Task 6.</p>
-</div>
-<div id="interpret-the-confidence-interval-for-the-slope" class="section level2">
-<h2>10. Interpret the confidence interval for the slope</h2>
-<p>The output from Task 6 includes a 95% confidence interval for the
-population slope. Using the “extreme populations” interpretation
-presented in the lecture slides (attributable to Cumming &amp; Finch,
-2001), explain what the lower and upper limits represent. Include both
-numerical limits and specify which quantities vary and which are fixed.
-What does the interval indicate about the null hypothesis that the
-population slope equals 0? Does this conclusion agree with the
-<em>p</em>-value from Task 6?</p>
+regression analysis in Task 4.</p>
 </div>
 <div id="reflect-on-your-use-of-ai" class="section level2">
-<h2>11. Reflect on your use of AI</h2>
+<h2>8. Reflect on your use of AI</h2>
 <p>Reflect on your use of AI during this Data Blitz. Did you discover
 any new techniques, uses, or prompting strategies that you could carry
 forward into your research workflow? Were there limitations or issues
 you encountered?</p>
 </div>
 <div id="create-the-report" class="section level2">
-<h2>12. Create the report</h2>
+<h2>9. Create the report</h2>
 <p>Use the provided R Markdown template (<a href="https://github.com/craigenders/psych250a/blob/main/data-blitz/Week%2010%20Data%20Blitz%20Template.Rmd">Week
 10 Data Blitz Template.Rmd</a>) to produce an HTML report containing
 your AI prompts, written explanations, R code, numerical results,
@@ -1888,7 +1850,7 @@ graphs—will appear automatically. You only need to enter the R code in
 the appropriate code chunks.</p>
 </div>
 <div id="be-prepared-to-present-your-results" class="section level2">
-<h2>13. Be prepared to present your results</h2>
+<h2>10. Be prepared to present your results</h2>
 <p>Groups will be selected at random to give informal five-minute
 presentations using their HTML reports. These will be off-the-cuff
 presentations and require no preparation beyond completing the
