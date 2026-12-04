@@ -8,6 +8,8 @@
 .fuse_hidden*
 
 # answer keys are never committed (knit-all.R keeps them in Dropbox)
-*Answer Key*
-*Optimal Answers*
-*Gold Standard*
+# [ _-] matches a space, underscore, or hyphen between the words
+*[Aa]nswer[ _-][Kk]ey*
+*[Oo]ptimal[ _-][Aa]nswers*
+*[Gg]old[ _-][Ss]tandard*
+*TA[ _-]Key*
